@@ -3,6 +3,23 @@ import type { Award, Certification } from '@/types/award';
 /** Honours & achievements (from the CV). Sorted by `order` desc in the UI. */
 export const awards: Award[] = [
   {
+    id: 'nama-best-trainee-2026',
+    order: 6,
+    title: {
+      en: 'Best Performance Trainee — Nama Water Services',
+      ar: 'ضمن أفضل المتدرّبين أداءً — نماء لخدمات المياه',
+    },
+    date: 'Nov 2026',
+    tag: {
+      en: 'Nama HSE Empowerment Programme',
+      ar: 'برنامج نماء لتمكين الصحة والسلامة والبيئة',
+    },
+    description: {
+      en: 'Named one of 6 Best Performance Trainees by the HS Manager and the General Manager of the Business Assurance and Excellence Directorate, for AI and web work that sped up the HSE team.',
+      ar: 'اختارني مدير الصحة والسلامة والمدير العام لوحدة ضمان وتميّز الأعمال ضمن أفضل ستة متدرّبين أداءً، تقديرًا لما قدّمته من حلول بالذكاء الاصطناعي وتطبيقات ويب سرّعت عمل فريق الصحة والسلامة والبيئة.',
+    },
+  },
+  {
     id: 'amict-2026',
     order: 5,
     title: {

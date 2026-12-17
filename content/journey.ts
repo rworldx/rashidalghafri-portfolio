@@ -140,8 +140,8 @@ export const journey: TimelineEntry[] = [
       ar: 'متدرّب — برنامج نماء لتمكين الصحة والسلامة والبيئة',
     },
     detail: {
-      en: 'Nama Water Services, Muscat · HSE team — incident reporting, inspections, observations and HSE dashboards in Intelex · Sep 2026',
-      ar: 'نماء لخدمات المياه، مسقط · ضمن فريق الصحة والسلامة والبيئة — الإبلاغ عن الحوادث وعمليات التفتيش وملاحظات السلامة ولوحات المتابعة في Intelex · سبتمبر 2026',
+      en: 'Nama Water Services, Muscat · Health & Safety Team · Sep – Dec 2026 · Built Ayn, an AI assistant for Intelex HS data, plus HSE web apps, training decks, and safety videos and posters published by Nama. Named one of 6 Best Performance Trainees.',
+      ar: 'نماء لخدمات المياه، مسقط · فريق الصحة والسلامة · سبتمبر – ديسمبر 2026 · طوّرتُ Ayn، مساعدًا ذكيًا لبيانات الصحة والسلامة في نظام Intelex، وصمّمتُ تطبيقات ويب وعروضًا تدريبية لفريق الصحة والسلامة والبيئة، وأعددتُ مقاطع فيديو وملصقات عن السلامة نشرتها نماء. واختِرتُ ضمن أفضل ستة متدرّبين أداءً في البرنامج.',
     },
   },
   {

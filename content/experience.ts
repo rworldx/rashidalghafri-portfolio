@@ -14,14 +14,18 @@ export const experience: ExperienceItem[] = [
       // Each language uses Nama's own official name for the unit. The English
       // says Directorate and the Arabic says وحدة; they are not translations
       // of each other and must not be made to match.
-      en: 'Nama Water Services · Business Assurance and Excellence Directorate, Muscat',
-      ar: 'نماء لخدمات المياه · وحدة ضمان وتميّز الأعمال، مسقط',
+      en: 'Nama Water Services · Health & Safety Team, Business Assurance and Excellence Directorate, Muscat',
+      ar: 'نماء لخدمات المياه · فريق الصحة والسلامة في وحدة ضمان وتميّز الأعمال، مسقط',
     },
-    period: { en: 'Sep 2026 – Present', ar: 'سبتمبر 2026 – حتى الآن' },
+    period: { en: 'Sep 2026 – Dec 2026', ar: 'سبتمبر 2026 – ديسمبر 2026' },
     bullets: [
       {
-        en: 'Working with the HSE team in Intelex — incident reporting, inspections, observations and HSE dashboards.',
-        ar: 'أعمل مع فريق الصحة والسلامة والبيئة على Intelex — الإبلاغ عن الحوادث وعمليات التفتيش وملاحظات السلامة ولوحات المتابعة.',
+        en: 'Built Ayn, an AI assistant for Intelex HS data, plus HSE web apps, training decks, and safety videos and posters published by Nama.',
+        ar: 'طوّرتُ Ayn، مساعدًا ذكيًا لبيانات الصحة والسلامة في نظام Intelex، وصمّمتُ تطبيقات ويب وعروضًا تدريبية لفريق الصحة والسلامة والبيئة، وأعددتُ مقاطع فيديو وملصقات عن السلامة نشرتها نماء.',
+      },
+      {
+        en: 'Named one of 6 Best Performance Trainees by the HS Manager and the General Manager of the Business Assurance and Excellence Directorate.',
+        ar: 'اختارني مدير الصحة والسلامة والمدير العام لوحدة ضمان وتميّز الأعمال ضمن أفضل ستة متدرّبين أداءً في البرنامج.',
       },
     ],
   },
