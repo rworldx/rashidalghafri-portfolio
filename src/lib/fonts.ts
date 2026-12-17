@@ -94,9 +94,26 @@ export const fontScriptAr = Aref_Ruqaa({
   display: 'swap',
 });
 
+/**
+ * Thmanyah ships its own Latin letters. Without a unicode-range, English words
+ * inside Arabic text render in Thmanyah's Latin instead of the site's Latin
+ * faces, so the same word looks different on /ar than on /en. Limiting the
+ * Arabic faces to Arabic code points lets Latin fall through to the next font
+ * in the stack. next/font only accepts literal values, so the range is
+ * written out in each face below. The generated Arial fallback is off for the
+ * same reason: it has no unicode-range and would catch Latin before the real
+ * Latin faces.
+ */
 export const fontSansAr = localFont({
   variable: '--font-sans-ar',
   display: 'swap',
+  adjustFontFallback: false,
+  declarations: [
+    {
+      prop: 'unicode-range',
+      value: 'U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF',
+    },
+  ],
   src: [
     {
       path: '../fonts/thmanyah/thmanyahsans-Regular.woff2',
@@ -115,6 +132,13 @@ export const fontSansAr = localFont({
 export const fontDisplayAr = localFont({
   variable: '--font-display-ar',
   display: 'swap',
+  adjustFontFallback: false,
+  declarations: [
+    {
+      prop: 'unicode-range',
+      value: 'U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF',
+    },
+  ],
   src: [
     {
       path: '../fonts/thmanyah/thmanyahserifdisplay-Regular.woff2',

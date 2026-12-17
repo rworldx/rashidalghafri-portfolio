@@ -282,7 +282,7 @@
     text-wrap: balance;
   }
   html[lang='ar'] .display-hero {
-    font-family: var(--font-display-ar), var(--font-sans-ar), sans-serif;
+    font-family: var(--font-display-ar), var(--font-display), sans-serif;
     font-variation-settings: normal;
     letter-spacing: 0;
     line-height: 1.18;
@@ -828,7 +828,7 @@
   }
   html[lang='ar'] .museum-1,
   html[lang='ar'] .museum-2 {
-    font-family: var(--font-display-ar), var(--font-sans-ar), sans-serif;
+    font-family: var(--font-display-ar), var(--font-display), sans-serif;
     letter-spacing: 0;
     line-height: 1.24;
     font-weight: 700;
@@ -878,7 +878,14 @@
 
 @layer utilities {
   .font-sans-ar {
-    font-family: var(--font-sans-ar), var(--font-sans), sans-serif;
+    font-family:
+      var(--font-sans-ar),
+      -apple-system,
+      BlinkMacSystemFont,
+      'SF Pro Text',
+      var(--font-sans),
+      system-ui,
+      sans-serif;
   }
   /**
    * Arabic headings swap to Thmanyah Serif Display.
@@ -892,7 +899,7 @@
   html[lang='ar'] .display-2,
   html[lang='ar'] .display-3,
   html[lang='ar'] .display-4 {
-    font-family: var(--font-display-ar), var(--font-sans-ar), sans-serif;
+    font-family: var(--font-display-ar), var(--font-display), sans-serif;
     font-variation-settings: normal;
     letter-spacing: 0;
     line-height: 1.24;
